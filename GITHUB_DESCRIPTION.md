@@ -1,13 +1,15 @@
-# وصف المستودع (GitHub Description)
+# GitHub repository description
 
-**الوصف القصير (حد 350 حرف):**
-Android AI chat app built with Kotlin and Compose. Streams replies from Groq, OpenAI-compatible APIs, and Gemini. Generates images, transcribes voice, sends files and video, and includes ElevenLabs and Groq Orpheus voice studios. Built inside AndroidIDE.
+**English (under 350 characters):**
+
+Android AI chat app built with Kotlin and Jetpack Compose. Supports Groq, Gemini, OpenAI-compatible APIs, streaming chat, image generation, voice transcription, file and video attachments, Groq Orpheus, and ElevenLabs Voice Studio. Built with AndroidIDE.
 
 **الوصف بالعربي:**
-تطبيق Android لمحادثة الذكاء الاصطناعي مكتوب بـ Kotlin وJetpack Compose. يدعم Groq وOpenAI وGemini، ويولّد الصور، ويفرّغ الصوت تلقائياً، ويرسل الملفات والفيديو، ومعه شاشة ElevenLabs وشاشة Groq Orpheus للصوت. مبني ليُترجم داخل AndroidIDE.
 
-**Topics مقترحة:**
+تطبيق Android لمحادثة الذكاء الاصطناعي مبني بـ Kotlin وJetpack Compose. يدعم Groq وGemini وواجهات OpenAI المتوافقة، والمحادثة المتدفقة وتوليد الصور وتفريغ الصوت وإرفاق الملفات والفيديو، مع Groq Orpheus وElevenLabs Voice Studio. يمكن بناء المشروع عبر AndroidIDE.
+
+**GitHub Topics:**
+
 `android` `kotlin` `jetpack-compose` `ai-chat` `groq` `gemini` `openai` `elevenlabs` `text-to-speech` `speech-to-text` `image-generation` `androidide`
 
-
-**الرابط المقترح للموقع/القناة (Website):** https://t.me/ndnd115
+**Website:** https://t.me/ndnd115

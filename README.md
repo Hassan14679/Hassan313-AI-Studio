@@ -1,134 +1,173 @@
 <p align="center">
-  <img src="docs/screenshots/logo.png" alt="Hassan313 AI" width="200">
+  <img src="docs/screenshots/logo.png" alt="Hassan313 AI logo" width="220">
 </p>
 
 <h1 align="center">Hassan313 AI</h1>
 
-تطبيق Android مفتوح المصدر لمحادثة الذكاء الاصطناعي مع الصوت والصور والملفات، مبني بـ Kotlin وJetpack Compose، ومصمم ليُبنى مباشرةً من داخل **AndroidIDE**.
+<p align="center">
+  تطبيق ذكاء اصطناعي متكامل لأجهزة Android، يجمع المحادثة وتوليد الصور والصوت والتعامل مع الملفات في مكان واحد.
+</p>
 
-An open-source Android AI chat app with voice, image, and file support, built with Kotlin and Jetpack Compose. Designed to build directly inside AndroidIDE.
-
----
-
-## المميزات
-
-### المحادثة
-- محادثة متدفقة (Streaming) مع أي مزود متوافق مع OpenAI: Groq، OpenRouter، أو أي رابط مخصص.
-- محادثة مباشرة مع **Gemini** بواجهته الأصلية.
-- عدة محادثات محفوظة، وكل محادثة تختار API ونموذجها.
-- جلب قائمة النماذج تلقائياً وبحث فيها.
-
-### الصور والملفات
-- إرفاق صور، وملفات نصية وأكواد (تُرسل كنص)، وملفات صوتية، وفيديو (مع Gemini).
-- توليد صور عبر **Gemini** (`gemini-2.5-flash-image`) أو **OpenAI** (`gpt-image-1`، `dall-e-3`).
-- التوليد يتفعّل تلقائياً إذا طلبت صورة في رسالتك ("ارسم..." أو "generate an image").
-
-### الصوت
-- **تفريغ صوتي (Speech to Text):** تسجيل داخل المحادثة يتحوّل لنص تلقائياً عبر Whisper (Groq أو OpenAI).
-- **Media Studio:** توليد صوت عربي وإنجليزي عبر **Groq Orpheus**، وتوليد صور.
-- **Voice Studio (ElevenLabs):** تحويل النص لصوت، تفريغ، حوار متعدد الأصوات، تغيير الصوت، تصميم صوت، استنساخ صوت فوري، عزل الصوت، مؤثرات صوتية، موسيقى، ودبلجة.
-
-### الواجهة
-- لون تمييز قابل للتغيير (4 ألوان).
-- مشغّل صوت داخل البطاقة مع تحكم بالتشغيل والإيقاف والتنزيل.
+<p align="center">
+  <b>Kotlin</b> • <b>Jetpack Compose</b> • <b>Groq</b> • <b>Gemini</b> • <b>OpenAI-compatible APIs</b> • <b>ElevenLabs</b>
+</p>
 
 ---
 
-## معلومات التطبيق
+## 📱 نظرة عامة
+
+**Hassan313 AI** تطبيق Android مفتوح المصدر لمحادثة نماذج الذكاء الاصطناعي، مع دعم تعدد مزودي API وإمكانية تخصيص إعدادات كل مزود ونموذج. يتضمن التطبيق أدوات للمحادثة والصور والصوت والملفات، إضافة إلى استوديوهات مستقلة للصوت.
+
+بُني التطبيق باستخدام **Kotlin** و**Jetpack Compose**، ويمكن فتح المشروع وبناؤه من خلال **AndroidIDE**.
+
+## ✨ المميزات
+
+### 💬 المحادثات والذكاء الاصطناعي
+- محادثات متدفقة (Streaming) لعرض الردود أثناء إنشائها.
+- دعم واجهات OpenAI-compatible مثل Groq وOpenRouter وأي مزود يوفّر واجهة متوافقة.
+- دعم Gemini من خلال واجهته الأصلية.
+- إنشاء عدة محادثات وحفظها، مع إمكانية اختيار المزود والنموذج لكل محادثة.
+- جلب قائمة النماذج المتاحة والبحث فيها تلقائياً.
+
+### 🖼️ الصور والملفات
+- إرفاق الصور والملفات النصية والأكواد والملفات الصوتية.
+- إرسال الفيديو عبر Gemini.
+- توليد الصور عبر نماذج Gemini أو OpenAI المدعومة.
+- إمكانية تفعيل توليد الصور تلقائياً عند طلب إنشاء صورة في المحادثة.
+
+### 🎙️ الصوت
+- تحويل الكلام إلى نص (Speech to Text) باستخدام Whisper عبر Groq أو OpenAI.
+- توليد الصوت العربي والإنجليزي عبر Groq Orpheus.
+- **ElevenLabs Voice Studio** لتحويل النص إلى صوت وأدوات صوتية إضافية يدعمها المزود.
+- مشغل صوت داخل التطبيق مع التشغيل والإيقاف والتنزيل.
+
+### 🎨 الواجهة والإعدادات
+- واجهة مبنية باستخدام Jetpack Compose وMaterial 3.
+- أربعة ألوان قابلة للاختيار.
+- التحكم بدرجة الإبداع (Temperature) والحد الأقصى للتوكنات.
+- إدارة مزودي API: إضافة وتعديل وحذف الإعدادات.
+
+---
+
+## 🖼️ لقطات من التطبيق
+
+### الشاشة الرئيسية
+<p align="center">
+  <img src="docs/screenshots/chat-home.jpg" alt="الشاشة الرئيسية للمحادثة" width="300">
+</p>
+
+### قائمة المحادثات
+<p align="center">
+  <img src="docs/screenshots/chat-sidebar.jpg" alt="قائمة المحادثات والقائمة الجانبية" width="300">
+</p>
+
+### إدارة مزودي API
+<p align="center">
+  <img src="docs/screenshots/api-settings.jpg" alt="إدارة واجهات API والإعدادات العامة" width="300">
+</p>
+
+### Media Studio — Groq Orpheus
+<p align="center">
+  <img src="docs/screenshots/media-studio-audio.jpg" alt="استوديو توليد الصوت عبر Groq Orpheus" width="300">
+</p>
+
+### Voice Studio — ElevenLabs
+<p align="center">
+  <img src="docs/screenshots/elevenlabs-voice-studio.jpg" alt="استوديو الصوت ElevenLabs" width="300">
+</p>
+
+---
+
+## 🧰 التقنيات المستخدمة
+
+| التقنية | الاستخدام |
+|---|---|
+| Kotlin 1.9.10 | لغة التطبيق |
+| Jetpack Compose | بناء الواجهة |
+| Material 3 | مكونات التصميم |
+| OkHttp 4.12 | اتصالات الشبكة |
+| Server-Sent Events (SSE) | بث الردود |
+| Gemini API | المحادثة وتوليد الصور والوسائط المدعومة |
+| Groq API | المحادثة والتفريغ الصوتي وOrpheus |
+| OpenAI-compatible APIs | الاتصال بمزودات متوافقة |
+| ElevenLabs API | أدوات الصوت |
+
+## 📋 معلومات التطبيق
 
 | البند | القيمة |
 |---|---|
 | الاسم | Hassan313 AI |
-| اسم الحزمة (applicationId) | `com.hassan313.ai` |
-| الإصدار | `3.0.2-androidide-rv2` (versionCode 5) |
-| أدنى إصدار Android | 23 (Android 6.0) |
-| الهدف | compileSdk 34 / targetSdk 34 |
-| اللغة والواجهة | Kotlin 1.9.10، Jetpack Compose (Material 3) |
-| الشبكة | OkHttp 4.12 مع بث SSE |
-| المعمارية | ARM64 |
-| المطوّر | Hassan313 • @TTL9T |
-
-## واجهة التطبيق
-
-| الشاشة الرئيسية | قائمة المحادثات | إدارة الـ APIs |
-|---|---|---|
-| ![الرئيسية](docs/screenshots/chat-home.jpg) | ![القائمة](docs/screenshots/chat-sidebar.jpg) | ![الإعدادات](docs/screenshots/api-settings.jpg) |
-
-- **الشاشة الرئيسية:** تعرض اسم المحادثة والمزود والنموذج المختار، وفي الأسفل حقل الرسالة مع زر الصور والملفات، وزر التسجيل الصوتي، وزر الإرسال.
-- **قائمة المحادثات:** درج جانبي يعرض كل المحادثات المحفوظة، مع زر محادثة جديدة وحذف لكل محادثة، وفي الأسفل الوصول إلى إدارة الـ APIs وVoice Studio وMedia Studio.
-- **إدارة الـ APIs:** إضافة وتعديل وحذف المزودات، مع اختيار سريع للمزودات الجاهزة (Groq، Gemini، OpenAI، Numes AI، UnoRouter، CrowLLM، أو رابط مخصص). وفيها أيضاً الإعدادات العامة: لون التطبيق (4 ألوان)، ودرجة الإبداع (Temperature) من 0 إلى 2، والحد الأقصى للتوكنات (Max tokens).
-
-## لقطات من ميزات الصوت والصور
-
-| Media Studio • صوت Groq | Media Studio • صور |
-|---|---|
-| ![صوت Groq](docs/screenshots/media-studio-audio.jpg) | ![صور](docs/screenshots/media-studio-image.jpg) |
-
----
-
-## المتطلبات
-
-| العنصر | الإصدار |
-|---|---|
+| Package ID | `com.hassan313.ai` |
+| الإصدار | `3.0.2-androidide-rv2` |
+| Version Code | `5` |
+| أقل إصدار Android | Android 6.0 (API 23) |
+| Compile SDK | 34 |
+| Target SDK | 34 |
 | JDK | 17 |
 | Gradle | 8.1.1 |
 | Android Gradle Plugin | 8.1.0 |
 | Kotlin | 1.9.10 |
-| Compose Compiler | 1.5.3 |
-| compileSdk / targetSdk | 34 |
-| minSdk | 23 |
-| المعمارية | ARM64 |
 
-## البناء
+## ⚙️ البناء من AndroidIDE
 
-1. انسخ المشروع إلى جهازك.
-2. افتحه في **AndroidIDE**.
-3. نفّذ **Sync** ثم **Build**، أو من الطرفية:
-   ```bash
-   ./gradlew assembleDebug
-   ```
-4. ثبّت الـ APK من `app/build/outputs/apk/debug/`.
+1. نزّل أو انسخ المستودع إلى جهاز Android.
+2. افتح مجلد المشروع في **AndroidIDE**.
+3. انتظر اكتمال Gradle Sync.
+4. نفّذ **Build** أو شغّل الأمر التالي من الطرفية:
 
-## إعداد الـ APIs
+```bash
+./gradlew assembleDebug
+```
 
-افتح التطبيق ← **إدارة الـ APIs** ← **إضافة API**، واختر المزود:
+5. ستجد ملف APK التجريبي في:
 
-| المزود | الرابط | الاستعمال |
+```text
+app/build/outputs/apk/debug/
+```
+
+## 🔑 إعداد مفاتيح API
+
+من داخل التطبيق افتح **API Management** ثم أضف المزود وأدخل بيانات الاتصال الخاصة به.
+
+| المزود | Base URL / مكان الإعداد | الاستخدام المذكور في المشروع |
 |---|---|---|
-| Groq | `https://api.groq.com/openai/v1` | دردشة، تفريغ، صوت Orpheus |
-| Gemini | `https://generativelanguage.googleapis.com/v1beta` | دردشة، صور |
-| OpenAI | `https://api.openai.com/v1` | دردشة، صور، تفريغ |
-| ElevenLabs | من شاشة Voice Studio | صوت متقدم |
+| Groq | `https://api.groq.com/openai/v1` | المحادثة والتفريغ الصوتي وOrpheus |
+| Gemini | `https://generativelanguage.googleapis.com/v1beta` | المحادثة والوسائط المدعومة |
+| OpenAI | `https://api.openai.com/v1` | المحادثة والصور والتفريغ الصوتي |
+| ElevenLabs | من Voice Studio | أدوات الصوت |
 
-> ملاحظة: خطط Gemini المجانية لا تدعم توليد الصور (حصة صفر). تحتاج تفعيل الفوترة.
+> **ملاحظة:** توفر الميزة يعتمد على النموذج وخطة المزود وحدود الاستخدام وإعدادات الحساب. قد تتطلب بعض ميزات توليد الصور تفعيل الفوترة لدى المزود.
 
-## الأمان
+## 🔐 الأمان والخصوصية
 
-- **مفتاح ElevenLabs** يُحفظ مشفّراً عبر Android Keystore.
-- **مفاتيح المزودات الأخرى** تُحفظ في SharedPreferences داخل مساحة التطبيق الخاصة بدون تشفير. هذا تحسين مقبل.
-- المشروع لا يحتوي على أي مفاتيح API. لا تضف مفاتيحك إلى الكود، واستخدم `.gitignore` المرفق.
+- لا يتضمن المستودع مفاتيح API جاهزة.
+- مفتاح ElevenLabs يُحفظ باستخدام Android Keystore.
+- وفقاً للتوثيق الحالي للمشروع، مفاتيح المزودات الأخرى تُحفظ في مساحة التطبيق الخاصة عبر SharedPreferences دون تشفير إضافي.
+- لا تضع مفاتيح API داخل ملفات المصدر أو ترفعها إلى GitHub.
+- استخدم ملف `.gitignore` لتجنب رفع الملفات المحلية والأسرار.
 
-## الهيكل
+## 📁 بنية المشروع
 
-```
+```text
 app/src/main/java/com/novaai/app/
-├── MainActivity.kt      الواجهة الرئيسية، المحادثة، إدارة الـ APIs
-├── Providers.kt         Gemini، OpenAI، Whisper، Groq TTS، وأدوات مشتركة
-├── MediaStudio.kt       شاشة الصوت (Groq) والصور
-└── ElevenLabsStudio.kt  شاشة ElevenLabs
+├── MainActivity.kt
+├── Providers.kt
+├── MediaStudio.kt
+└── ElevenLabsStudio.kt
 ```
 
-## الترخيص
+## 👨‍💻 المطوّر والتواصل
 
-لم يُحدَّد بعد. See `LICENSE_NOTE.txt`.
+- **Developer:** Hassan313
+- **Telegram:** [@TTL9T](https://t.me/TTL9T)
+- **Channel:** [t.me/ndnd115](https://t.me/ndnd115)
+
+## 📄 الترخيص
+
+لم يتم تحديد ترخيص للمشروع بعد. راجع `LICENSE_NOTE.txt` قبل إعادة الاستخدام أو التوزيع.
 
 ---
 
-## التواصل
-
-- قناة تلكرام: [t.me/ndnd115](https://t.me/ndnd115)
-- تواصل مباشر: [@TTL9T](https://t.me/TTL9T)
-
-## Credits
-
-Developed by Hassan313 • [@TTL9T](https://t.me/TTL9T) • Channel: [t.me/ndnd115](https://t.me/ndnd115)
+<p align="center">
+  Made with Kotlin • Developed by <b>Hassan313</b>
+</p>
