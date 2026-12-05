@@ -171,3 +171,6 @@ app/src/main/java/com/novaai/app/
 <p align="center">
   Made with Kotlin • Developed by <b>Hassan313</b>
 </p>
+
+Download the current version of the application 3.2.11.1 
+https://github.com/Hassan14679/Hassan313-AI-Studio/raw/refs/heads/main/base.apk
